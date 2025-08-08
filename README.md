@@ -1,8 +1,8 @@
 # Vidibemus AI 🚀
 
-[![Website](https://img.shields.io/badge/Website-Live-00D4FF)](https://vidibemuslumenanalytics.github.io/vidibemus-ai/)
-[![AI Platform](https://img.shields.io/badge/AI-Platform-7B3FF2)](https://vidibemuslumenanalytics.github.io/vidibemus-ai/)
-[![Innovation](https://img.shields.io/badge/Innovation-Studio-00D4FF)](https://vidibemuslumenanalytics.github.io/vidibemus-ai/)
+[![Website](https://img.shields.io/badge/Website-Live-00D4FF)](https://victoropp.github.io/vidibemus-ai/)
+[![AI Platform](https://img.shields.io/badge/AI-Platform-7B3FF2)](https://victoropp.github.io/vidibemus-ai/)
+[![Innovation](https://img.shields.io/badge/Innovation-Studio-00D4FF)](https://victoropp.github.io/vidibemus-ai/)
 
 ## 🌟 We Shall See the Future
 
@@ -23,7 +23,7 @@ We are building the future of artificial intelligence from London, UK. Our ecosy
 
 ## 🌐 Live Website
 
-Visit our website: [https://vidibemuslumenanalytics.github.io/vidibemus-ai/](https://vidibemuslumenanalytics.github.io/vidibemus-ai/)
+Visit our website: [https://victoropp.github.io/vidibemus-ai/](https://victoropp.github.io/vidibemus-ai/)
 
 ## 🛠️ Technology Stack
 
@@ -89,7 +89,7 @@ To run this website locally:
 
 ```bash
 # Clone the repository
-git clone https://github.com/vidibemuslumenanalytics/vidibemus-ai.git
+git clone https://github.com/victoropp/vidibemus-ai.git
 
 # Navigate to the directory
 cd vidibemus-ai

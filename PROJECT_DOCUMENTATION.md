@@ -18,9 +18,10 @@
 - **Date:** January 2025
 
 ### Current Deployment (Active)
-- **Repository:** vidibemuslumenanalytics/vidibemus-ai
-- **GitHub Pages URL:** https://vidibemuslumenanalytics.github.io/vidibemus-ai/
-- **Date:** January 2025 (Rebranded)
+- **Main Repository:** victoropp/vidibemus-ai
+- **Main GitHub Pages URL:** https://victoropp.github.io/vidibemus-ai/
+- **Backup Repository:** vidibemuslumenanalytics/vidibemus-ai
+- **Date:** January 2025 (Rebranded and moved to victoropp)
 
 ### Deployment Steps Completed:
 1. Initialized git repository
@@ -284,8 +285,9 @@ mailto:vidibemuslumenanalytics@gmail.com
 ## Important URLs
 
 ### Current Active Sites:
-- **NEW Vidibemus AI Site:** https://vidibemuslumenanalytics.github.io/vidibemus-ai/
-- **NEW GitHub Repo:** https://github.com/vidibemuslumenanalytics/vidibemus-ai
+- **MAIN Vidibemus AI Site:** https://victoropp.github.io/vidibemus-ai/
+- **MAIN GitHub Repo:** https://github.com/victoropp/vidibemus-ai
+- **Backup Site:** https://vidibemuslumenanalytics.github.io/vidibemus-ai/
 - **Legacy Site:** https://vidibemuslumenanalytics.github.io/vidibemuslumenanalytics/
 
 ### Domains & Contact:
@@ -353,7 +355,10 @@ Complete transformation from "Vidibemus Lumen Analytics" to "Vidibemus AI" to re
 # Old repository (maintained)
 https://github.com/vidibemuslumenanalytics/vidibemuslumenanalytics
 
-# New repository (active)
+# Main repository (active)
+https://github.com/victoropp/vidibemus-ai
+
+# Backup repository
 https://github.com/vidibemuslumenanalytics/vidibemus-ai
 ```
 
@@ -384,4 +389,12 @@ For questions about this documentation or the project:
 ---
 
 *Documentation created: January 2025*
-*Last updated: January 2025 - Rebrand to Vidibemus AI*
+*Last updated: January 2025 - Rebrand to Vidibemus AI and migration to victoropp account*
+
+---
+
+## Account Migration History
+
+1. **Original:** vidibemuslumenanalytics/vidibemuslumenanalytics (Vidibemus Lumen Analytics)
+2. **Rebrand:** vidibemuslumenanalytics/vidibemus-ai (Vidibemus AI)
+3. **Current:** victoropp/vidibemus-ai (Main account consolidation)
